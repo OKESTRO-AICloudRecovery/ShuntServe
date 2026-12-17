@@ -2,7 +2,7 @@
 
 ShuntServe is a distributed LLM serving system that maximizes cost-efficiency by leveraging heterogeneous spot GPU instances. It jointly optimizes model placement across GPUs with different capabilities, balances load via weighted round-robin scheduling, and tolerates spot interruptions through output-preserving request migration and concurrent initialization.
 
-### Modules
+## Modules
 
 Each module has its own README with detailed documentation.
 
@@ -16,7 +16,7 @@ Each module has its own README with detailed documentation.
 | **Infrastructure as Code** | [`IaC/`](IaC/) | Terraform configuration for provisioning the evaluation cluster on AWS (VPC, security groups, IAM, EC2 GPU instances). See [IaC/README.md](IaC/README.md). |
 | **Experiment Scripts** | [`ArtifactEvaluation/`](ArtifactEvaluation/) | End-to-end benchmark scripts covering offline/online throughput, per-pipeline ranking, and spot interruption scenarios; plus reference results and figure-generating notebooks under `ReferenceData/`. See [ArtifactEvaluation/README.md](ArtifactEvaluation/README.md). |
 
-### Directory Structure
+## Directory Structure
 
 ```
 ShuntServe/
@@ -155,7 +155,7 @@ source ~/.bashrc
 ### Step 2 — Install ShuntServe and Inference Engine (custom vLLM 0.8.1)
 
 ```bash
-git clone https://github.com/ddps-lab/ShuntServe.git
+git clone https://github.com/OKESTRO-AICloudRecovery/ShuntServe.git
 cd ShuntServe
 bash install.sh
 ```
